@@ -1,0 +1,38 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+}
+
+body {
+  overflow: hidden;
+}
+
+main {
+  height: 100%;
+  width: 100%;
+  background-color: black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+main button {
+  padding: 12px 20px;
+  border-radius: 20px;
+  background-color: crimson;
+  color: white;
+  cursor: pointer;
+  border: none;
+  position: relative;
+  z-index: 10;
+}
+main button:hover {
+  background-color: darkred;
+}
+main button:active {
+  scale: 0.95;
+}/*# sourceMappingURL=style.css.map */
